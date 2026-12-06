@@ -1,0 +1,12 @@
+PUT_YOUR_GBA_ROM_HERE.txt
+
+Place your legally obtained Kirby & The Amazing Mirror GBA ROM in this
+"rom" folder.
+
+Supported images:
+  - USA (B8KE), Europe (B8KP) and Japan (B8KJ) dumps;
+  - fan translations and ROM hacks with a matching title or an 8 MB /
+    16 MB image size.
+
+The file name does not matter; the launcher auto-detects the best ROM.
+Only use a ROM you legally own. Do not share or distribute game images.
